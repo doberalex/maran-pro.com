@@ -1,0 +1,83 @@
+AuthType Basic
+AuthName "Authorization"
+AuthUserFile /home/elux/www/.htpasswd
+Require valid-user
+
+php_value max_input_vars 10000
+php_value display_errors 1
+php_value display_startup_errors 1
+php_value error_reporting E_ALL
+
+
+
+Options -Indexes
+ErrorDocument 404 /404.php
+
+
+Options +FollowSymLinks
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^maran-pro.com
+RewriteRule ^(.*) https://www.maran-pro.com/$1 [R=301,L]
+
+RewriteBase /
+
+
+RewriteRule ^(.*)/products/(.*)$ $1/electrolux/$2 [R=301,L]
+RewriteRule ^(.*)/produkte/(.*)$ $1/electrolux/$2 [R=301,L]
+
+RewriteRule ^(.*)universalkühenmaschinen/(.*) https://www.maran-pro.com/$1universalküchenmaschinen/$2 [R=301,L]
+RewriteRule ^(.*)other-equimpent/(.*) https://www.maran-pro.com/$1other-equipment/$2 [R=301,L]
+
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-l
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !/bitrix/urlrewrite.php$
+RewriteRule ^(.*)$ /bitrix/urlrewrite.php [L]
+RewriteRule .* - [E=REMOTE_USER:%{HTTP:Authorization}]
+
+
+<IfModule mod_dir.c>
+  DirectoryIndex index.php index.html
+</IfModule>
+
+# кеширование в браузере на стороне пользователя
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access 7 days"
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType text/html "access plus 7 day"
+    ExpiresByType text/x-javascript "access 1 year"
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/jpg "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/x-icon "access 1 year"
+</IfModule>
+
+# Cache-Control
+<ifModule mod_headers.c>
+    # 30 дней
+    <filesMatch "\.(ico|pdf|flv|jpg|jpeg|png|gif|swf)$">
+        Header set Cache-Control "max-age=2592000, public"
+    </filesMatch>
+
+    # 30 дней
+    <filesMatch "\.(css|js)$">
+        Header set Cache-Control "max-age=2592000, public"
+    </filesMatch>
+
+    # 2 дня
+    <filesMatch "\.(xml|txt)$">
+        Header set Cache-Control "max-age=172800, public, must-revalidate"
+    </filesMatch>
+
+    # 1 день
+    <filesMatch "\.(html|htm|php)$">
+        Header set Cache-Control "max-age=172800, private, must-revalidate"
+    </filesMatch>
+</ifModule>

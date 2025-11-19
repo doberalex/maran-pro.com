@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Registrieren";
+$arDirProperties = array(
+
+);
+?>

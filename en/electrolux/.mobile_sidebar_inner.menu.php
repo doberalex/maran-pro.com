@@ -1,0 +1,81 @@
+<?
+$aMenuLinks = Array(
+    Array(
+        "Industrial and Other Cooking",
+        "/en/electrolux/industrial-and-other-cooking/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Cook & Chill",
+        "/en/electrolux/cook-chill/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Modular Cooking",
+        "/en/electrolux/modular-cooking/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Refrigeration",
+        "/en/electrolux/refrigeration/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Libero Line plug-in Equipment",
+        "/en/electrolux/libero-line-plug-in-equipment/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Servery",
+        "/en/electrolux/servery/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Food Preparation",
+        "/en/electrolux/food-preparation/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Dishwashing",
+        "/en/electrolux/dishwashing/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Stainless Steel Fabrication",
+        "/en/electrolux/stainless-steel-fabrication/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Ventilation",
+        "/en/electrolux/ventilation/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Laundry",
+        "/en/electrolux/laundry/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

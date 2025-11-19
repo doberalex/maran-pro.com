@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Laundry";
+$arDirProperties = array(
+
+);
+?>

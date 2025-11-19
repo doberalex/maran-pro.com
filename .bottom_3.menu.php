@@ -1,0 +1,81 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"About Us", 
+		"/en/about-us/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"News", 
+		"/en/news/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Our Customers", 
+		"/en/our-customers/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Projects", 
+		"/en/projects/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Payment", 
+		"/en/payment/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Shipping", 
+		"/en/shipping/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Service", 
+		"/en/service/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Policies", 
+		"/en/policies/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Privacy Policy", 
+		"/en/privacy/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Impressum", 
+		"/en/impressum/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+	Array(
+		"Contacts", 
+		"/en/contacts/", 
+		Array(), 
+		Array(), 
+		"" 
+	)
+);
+?>

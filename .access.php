@@ -1,0 +1,13 @@
+<?
+$PERM["update_price"]["2"]="X";
+$PERM["update_price"]["5"]="X";
+$PERM["update_price"]["3"]="X";
+$PERM["update_price"]["4"]="X";
+$PERM["update_price"]["8"]="X";
+$PERM["update_price"]["9"]="X";
+$PERM["update_price"]["10"]="X";
+$PERM["update_price"]["6"]="X";
+$PERM["update_price"]["7"]="X";
+$PERM["update_price"]["*"]="X";
+$PERM["/"]["*"]="R";
+?>

@@ -1,0 +1,72 @@
+.project-list .item {
+    position: relative;
+    margin: 0;
+    width: 540px;
+    height: 300px;
+}
+
+.project-list .item:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: block;
+    top: 0;
+    left: 0;
+    background: #00266e;
+    opacity: 0.2;
+    z-index: 1;
+}
+
+.project-list .item img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+.project-list .item a {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.project-list .item a h2 {
+    position: relative;
+    font-size: 30px;
+    color: #fff;
+    padding: 28px 143px;
+    text-align: center;
+    width: 100%;
+}
+
+.project-list .item a h2:before {
+    display: block;
+    height: 2px;
+    width: 50%;
+    margin: auto;
+    background: #b70000;
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+}
+
+.project-list .item a h2:after {
+    display: block;
+    height: 2px;
+    width: 50%;
+    margin: auto;
+    background: #b70000;
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}

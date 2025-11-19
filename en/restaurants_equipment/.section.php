@@ -1,0 +1,3 @@
+<?
+$sSectionName="Ausrüstung für Restaurants";
+?>

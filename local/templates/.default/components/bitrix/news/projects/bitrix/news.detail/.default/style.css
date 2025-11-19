@@ -1,0 +1,104 @@
+
+.project-detail .item {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    width: 100%;
+}
+
+.project-detail .item img {
+    width: 100%;
+    position: absolute;
+    top: -9999px;
+    bottom: -9999px;
+    left: -9999px;
+    right: -9999px;
+    margin: auto;
+}
+
+.project-detail .item:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: block;
+    top: 0;
+    left: 0;
+    background: #00266e;
+    opacity: 0.2;
+    z-index: 1;
+}
+
+.project-detail .text {
+    margin-top: 20px;
+}
+
+.project-detail h2 {
+    line-height: 46px;
+    margin-top: 8px;
+}
+
+.project-detail .item {
+    position: relative;
+    margin: auto;
+}
+
+.project-detail .item:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: block;
+    top: 0;
+    left: 0;
+    background: #00266e;
+    opacity: 0.2;
+    z-index: 1;
+}
+
+.project-detail .item .a {
+    position: relative;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.project-detail .item .a h1 {
+    position: relative;
+    font-size: 30px;
+    color: #fff;
+    padding: 28px 143px;
+    text-align: center;
+}
+
+.project-detail .item .a h1:before {
+    display: block;
+    height: 2px;
+    width: 200PX;
+    margin: auto;
+    background: #b70000;
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    max-width: 350px;
+}
+
+.project-detail .item .a h1:after {
+    bottom: 0;
+    display: block;
+    height: 2px;
+    width: 200PX;
+    margin: auto;
+    background: #b70000;
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    max-width: 350px;
+}

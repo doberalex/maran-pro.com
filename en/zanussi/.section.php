@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Zanussi";
+$arDirProperties = array(
+
+);
+?>

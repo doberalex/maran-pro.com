@@ -1,0 +1,25 @@
+<?
+$aMenuLinks = Array(
+    Array(
+        "Payment",
+        "/en/payment/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Shipping",
+        "/en/shipping/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Service",
+        "/en/service/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

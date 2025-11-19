@@ -1,0 +1,46 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"For Resellers", 
+		"/en/reseller/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+    Array(
+        "About",
+        "/en/about-us/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Info",
+        "/en/info/",
+        Array(),
+        Array(),
+        ""
+    ),
+	Array(
+		"Clients",
+		"/en/our-customers/",
+		Array(), 
+		Array(), 
+		"" 
+	),
+    Array(
+        "Projects",
+        "/en/projects/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Contacts",
+        "/en/contacts/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

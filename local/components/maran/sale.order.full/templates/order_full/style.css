@@ -1,0 +1,157 @@
+table.sale_order_full {
+    width: 100%;
+    background-color: #F9FAFB;
+    border-collapse: collapse;
+}
+
+/*Table head*/
+table.sale_order_full th {
+    background-image: url(images/table_head.gif);
+    background-repeat: repeat-x;
+    text-align: left;
+    color: #25639A;
+}
+
+/* Table cells and heads*/
+table.sale_order_full th, table.sale_order_full td {
+    border: 1px solid #ADC3D5;
+    padding: 3px 5px;
+    vertical-align: top;
+}
+
+table.sale_order_full_table_no_border
+table.sale_order_full_table_no_border {
+    width: 100%;
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+}
+
+/* Table cells and heads*/
+table.sale_order_full_table_no_border td {
+    padding: 3px 5px;
+    vertical-align: top;
+}
+
+table.sale_order_full_table td {
+    vertical-align: top;
+}
+
+table.sale_order_full_table td img {
+    margin-right: 5px;
+}
+
+.sof-req {
+    color: red;
+}
+
+.sale_order_full_table label {
+    display: inline-block;
+    color: #5a6c77;
+    margin-right: 47px;
+    margin-bottom: 21px;
+}
+
+.sale_order_full_table input[type="text"],
+.sale_order_full_table input[type="password"],
+.sale_order_full_table select,
+.sale_order_full_table textarea {
+    background: #f8fafc;
+    border: 1px solid #ccd5db;
+    border-radius: 2px;
+    padding: 5px;
+    margin-bottom: 10px;
+    color: #000;
+    display: block;
+    width: 100%;
+}
+
+.sale_order_full_table select {
+    cursor: pointer;
+}
+
+.items_row_form > b {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-weight: 300;
+}
+
+.item_form {
+    display: inline-block;
+    margin-right: 10px;
+    width: 174px;
+}
+
+.item_form input,
+.item_form select {
+    width: 100%;
+    background: #f8fafc;
+    border: 1px solid #ccd5db;
+    border-radius: 2px;
+    padding: 5px;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+label {
+    display: block;
+    color: #5a6c77;
+}
+
+
+.btn-main {
+    margin-top: 20px;
+}
+
+.order-step-title {
+	margin-bottom: 0 !important;
+}
+
+.pcidss {
+    float: right;
+    margin-top: -64px;
+}
+
+.order-form-col .panel__body {
+    padding: 20px 0 0 54px;
+}
+
+.order .info {
+    font-size: 11px;
+}
+
+.btn-main-2 {
+    color: #111541;
+    background: #fff;
+    padding: 8px 30px;
+    -moz-border-radius: 4px;
+    -webkit-border-radius: 4px;
+    -o-border-radius: 4px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+.panel__title.not-arrow::before {
+    display: none;
+}
+
+.line2 {
+    padding-left: 15px;
+}
+
+@media all and (max-width: 390px) {
+    .line2 {
+        padding-left: 0px;
+    }
+    .items_row_form .checkbox_row .checkbox_line {
+        float: none;
+    }
+}
+
+#same_Address .item_form input {
+    color: #5a6c77;
+}
+
+#same_Address .item_form .selection span {
+    color: #5a6c77;
+}

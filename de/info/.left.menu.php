@@ -1,0 +1,25 @@
+<?php
+$aMenuLinks = Array(
+    Array(
+        "Zahlung",
+        "/de/zahlung/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Versand",
+        "/de/versand/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Service",
+        "/de/service/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

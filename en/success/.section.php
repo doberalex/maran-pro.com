@@ -1,0 +1,7 @@
+<?
+
+$sSectionName = "Success";
+$arDirProperties = [
+
+];
+?>

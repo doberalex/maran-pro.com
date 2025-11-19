@@ -1,0 +1,32 @@
+<?php
+$aMenuLinks = Array(
+    Array(
+        "Für Wiederverkäufer",
+        "/de/reseller/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Zahlung",
+        "/de/zahlung/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Versand",
+        "/de/versand/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Service",
+        "/de/service/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Warenkorb";
+$arDirProperties = array(
+
+);
+?>

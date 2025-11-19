@@ -1,0 +1,3 @@
+<?
+$sSectionName="Zahlung und Versand";
+?>

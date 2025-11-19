@@ -1,0 +1,3 @@
+<?
+$sSectionName="Unsere Geschichte";
+?>

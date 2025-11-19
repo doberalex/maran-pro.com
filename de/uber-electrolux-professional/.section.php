@@ -1,0 +1,3 @@
+<?
+$sSectionName="Über Electrolux Professional";
+?>

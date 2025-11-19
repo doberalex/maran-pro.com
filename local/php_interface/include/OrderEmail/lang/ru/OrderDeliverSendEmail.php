@@ -1,0 +1,5 @@
+<?php
+$MESS['DELIVERY_EMAIL_DAYS'] = 'день';
+$MESS['DELIVERY_EMAIL_WEEKS'] = 'неделя';
+$MESS['DELIVERY_EMAIL_MONTHS'] = 'месяц';
+?>

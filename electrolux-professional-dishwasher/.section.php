@@ -1,0 +1,3 @@
+<?
+$sSectionName="Electrolux Professional Dishwasher";
+?>

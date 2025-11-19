@@ -1,0 +1,46 @@
+<?
+$aMenuLinks = Array(
+    Array(
+        "Products",
+        "/en/electrolux/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "About Us",
+        "/en/about-us/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Payment",
+        "/en/payment/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Shipping",
+        "/en/shipping/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Policies",
+        "/en/policies/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Contacts",
+        "/en/contacts/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

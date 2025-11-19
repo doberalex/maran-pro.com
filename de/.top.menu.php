@@ -1,0 +1,46 @@
+<?
+$aMenuLinks = Array(
+	Array(
+		"Für Wiederverkäufer", 
+		"/de/reseller/", 
+		Array(), 
+		Array(), 
+		"" 
+	),
+    Array(
+        "Über uns",
+        "/de/uber-uns/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Info",
+        "/de/info/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Kunden",
+        "/de/unsere-kunden/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Projekte",
+        "/de/projekte/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Kontakt",
+        "/de/kontakt/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

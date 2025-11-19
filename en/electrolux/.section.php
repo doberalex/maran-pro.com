@@ -1,0 +1,6 @@
+<?
+$sSectionName = "Products";
+$arDirProperties = array(
+
+);
+?>

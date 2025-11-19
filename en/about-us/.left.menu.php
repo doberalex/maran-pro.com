@@ -1,0 +1,32 @@
+<?php
+$aMenuLinks = Array(
+    Array(
+        "Company",
+        "/en/about-us/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "News",
+        "/en/news/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Policies",
+        "/en/policies/",
+        Array(),
+        Array(),
+        ""
+    ),
+    Array(
+        "Impressum",
+        "/en/impressum/",
+        Array(),
+        Array(),
+        ""
+    ),
+);
+?>

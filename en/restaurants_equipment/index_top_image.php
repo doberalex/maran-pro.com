@@ -1,0 +1,1 @@
+<img src="/img/text-page-img.jpg" alt="">
