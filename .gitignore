@@ -1,0 +1,37 @@
+# Bitrix system folders
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/html_pages/
+/bitrix/backup/
+/bitrix/tmp/
+/upload/tmp/
+
+# Upload folder — except essential files
+/upload/*
+!/upload/resize_cache/.gitkeep
+!/upload/iblock/
+
+# Logs
+/bitrix/php_interface/dbconn*.php
+/bitrix/php_interface/smtp_password.php
+/local/php_interface/dbconn*.php
+
+# System files
+/bitrix/.settings.php
+/bitrix/.settings_extra.php
+
+# Composer
+/vendor/
+
+# IDE
+/.idea/
+/.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+/node_modules/
+/package-lock.json
