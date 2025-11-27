@@ -15,6 +15,17 @@ use Bitrix\Main\ModuleManager;
 
 $this->setFrameMode(true);
 
+// --- Noindex: закрываем карточки запчастей ---
+global $APPLICATION;
+
+// Если загружен элемент и инфоблок совпадает — ставим noindex
+if (
+	isset($arResult["IBLOCK_ID"]) &&
+	intval($arResult["IBLOCK_ID"]) === IBLOCK_ID_CATALOG_SPARE_PARTS
+) {
+	$APPLICATION->AddHeadString('<meta name="robots" content="noindex, nofollow">');
+}
+
 if (isset($arParams['USE_COMMON_SETTINGS_BASKET_POPUP']) && $arParams['USE_COMMON_SETTINGS_BASKET_POPUP'] == 'Y')
 {
 	$basketAction = (isset($arParams['COMMON_ADD_TO_BASKET_ACTION']) ? array($arParams['COMMON_ADD_TO_BASKET_ACTION']) : array());
