@@ -38,6 +38,33 @@ if ($isSparePartsSection && $isPagination) {
 	$APPLICATION->AddHeadString('<meta name="robots" content="noindex, nofollow">');
 }
 
+// Только для разделов запчастей
+if ($isSparePartsSection) {
+	
+	// Получаем название раздела
+	$sectionName = $arResult["SECTION"]["NAME"];
+	
+	// Формируем стандартный H1
+	$h1 = "Electrolux Professional " . $sectionName;
+	
+	// Проверяем пагинацию
+	$pageNumber = 1;
+	foreach ($_GET as $key => $value) {
+		if (strpos($key, 'PAGEN_') !== false) {
+			$pageNumber = intval($value);
+			break;
+		}
+	}
+	
+	// Если не первая страница — добавляем "– Page N"
+	if ($pageNumber > 1) {
+		$h1 .= " – Page " . $pageNumber;
+	}
+	
+	// Устанавливаем H1
+	$APPLICATION->SetTitle($h1);
+}
+
 if (!isset($arParams['FILTER_VIEW_MODE']) || (string)$arParams['FILTER_VIEW_MODE'] == '')
 	$arParams['FILTER_VIEW_MODE'] = 'VERTICAL';
 $arParams['USE_FILTER'] = (isset($arParams['USE_FILTER']) && $arParams['USE_FILTER'] == 'Y' ? 'Y' : 'N');
