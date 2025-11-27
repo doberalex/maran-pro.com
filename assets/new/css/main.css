@@ -6239,6 +6239,7 @@ body {
   -webkit-box-align: center;
   -ms-flex-align: center;
   align-items: center;
+  text-align: right;
 }
 
 @media only screen and (max-width: 1023px) {
@@ -6297,7 +6298,6 @@ body {
 .cart__total {
   font-size: 40px;
   color: #E01A49;
-  margin-right: 25px;
 }
 
 @media only screen and (max-width: 767px) {
