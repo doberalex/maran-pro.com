@@ -420,11 +420,7 @@ $strAlt = (
                         <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
                     </span>
                     <?php endif; ?>
-                    <a class="product__award" href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html"
-                       target="_blank"
-                       onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-                        <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png">
-                    </a>
+                    
                 </div>
                 <?php
             }

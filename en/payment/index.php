@@ -32,16 +32,6 @@ $APPLICATION->SetTitle("Payment");
             Credit card payments are processed by our payment partner (PayOne). Thus, the safe treatment of your sensitive confidential data is ensured.
         </p>
         <p>
-            The website complies with the Payment Card Industry Data Security Standard (PCI DSS):
-            <a target="_blank" href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_en.html">click to check</a>.
-        </p>
-        <p>
-            <a href = "https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_en.html"
-               target = "_blank" oncl ick = "window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-                <img src = "https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png" />
-            </a>
-        </p>
-        <p>
             <b>Our payment partner - PAYONE GmbH</b><br>
             Fraunhoferstraße 2-4, 24118 Kiel, Germany<br>
             Registered place: Kiel - Amtsgericht Kiel HRB 6107 -<br>

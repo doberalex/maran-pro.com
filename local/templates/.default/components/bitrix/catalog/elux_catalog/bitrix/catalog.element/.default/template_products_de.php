@@ -469,11 +469,7 @@ isset($arResult["IPROPERTY_VALUES"]["ELEMENT_DETAIL_PICTURE_FILE_ALT"]) && $arRe
                         <div class="bx_stick average left top" id="<? echo $arItemIDs['STICKER_ID'] ?>" title="<? echo $arResult['LABEL_VALUE']; ?>"><? echo $arResult['LABEL_VALUE']; ?></div>
                         <?php
                     } ?>
-                    <a class="product__award" href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html"
-                       target="_blank"
-                       onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-                        <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png">
-                    </a>
+                    
                     <?php
                     if ($arResult['SHOW_SLIDER']) {
                         if (!isset($arResult['OFFERS']) || empty($arResult['OFFERS'])) {
