@@ -24,10 +24,10 @@ if($arResult["VARIABLES"]["ELEMENT_CODE"]) {
 <section class="product-list section --editor">
     <div class="wrap">
         <div class="widget-title">
-            <h1 class="title">
+            <h2 class="title">
                 <?php
                 $APPLICATION->ShowTitle(false);?>
-            </h1>
+            </h2>
             <div class="line">&nbsp;</div>
         </div>
 <?$ElementID = $APPLICATION->IncludeComponent(
