@@ -34,10 +34,36 @@ $host = $_SERVER['HTTP_HOST'];
 $url  = $APPLICATION->GetCurUri();
 $curPage = $APPLICATION->GetCurPage();
 
-$number = $meta['PAGE_COUNT'] < 2 ? '' : GetMessage('CATALOG_PAGE_TITLE', ['%PAGE_NUM%' => $meta['PAGE_NUMBER']]);
+// CANONICAL
+if ($meta['PAGE_NUMBER'] > 1) {
+    // Для пагинации canonical = сама страница
+    $canonical = $curPage . '?PAGEN_1=' . $meta['PAGE_NUMBER'];
+} else {
+    // Для первой страницы canonical = без пагинации
+    $canonical = $curPage;
+}
 
-$APPLICATION->SetTitle(GetMessage('CATALOG_SEO_TITLE', ['%TITLE%' => $meta['TITLE'], '%PAGE_NUM%' =>$number]));
-$APPLICATION->SetPageProperty("description", GetMessage('CATALOG_SEO_DESC', ['%TITLE%' => $meta['TITLE'], '%PAGE_NUM%' =>$number]));
+$APPLICATION->AddHeadString('<link rel="canonical" href="' . $canonical . '">', true);
+
+
+// Добавляем "- Page N" только начиная со 2-й страницы
+if ($meta['PAGE_NUMBER'] > 1) {
+    $number = GetMessage('CATALOG_PAGE_TITLE', ['%PAGE_NUM%' => $meta['PAGE_NUMBER']]);
+} else {
+    $number = '';
+}
+
+
+$title = GetMessage('CATALOG_SEO_TITLE', ['%TITLE%' => $meta['TITLE'], '%PAGE_NUM%' => $number]);
+$desc  = GetMessage('CATALOG_SEO_DESC',  ['%TITLE%' => $meta['TITLE'], '%PAGE_NUM%' => $number]);
+
+// Убираем случаи " - Page 1"
+$title = preg_replace('/\s*-?\s*Page\s*1$/i', '', $title);
+$desc  = preg_replace('/\s*-?\s*Page\s*1/i', '', $desc);
+
+$APPLICATION->SetTitle(trim($title));
+$APPLICATION->SetPageProperty("description", trim($desc));
+
 $APPLICATION->SetPageProperty("keywords", $meta['TITLE']);
 
 $APPLICATION->AddHeadString('<meta property="og:title" content="' . $meta['TITLE'] . '">');

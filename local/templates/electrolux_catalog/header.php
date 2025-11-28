@@ -59,6 +59,10 @@ $altUrl = getAltUrl(SITE_CUR_LANG);
 
 	$APPLICATION->IncludeFile('/include/counters.php');
 	?>
+    <?php if ($APPLICATION->GetPageProperty('canonical')): ?>
+        <link rel="canonical" href="<?=$APPLICATION->GetPageProperty('canonical')?>">
+    <?php endif; ?>
+
 </head>
 <body class="body">
 <div class="wrapper">
