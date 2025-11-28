@@ -352,7 +352,7 @@ if (!empty($arResult['ITEMS']))
                        data-name="<?= $arItem['NAME'] ?>"
                        data-category="<?= $arResult['NAME'] ?>"
                        data-price="<?= $arItem['PRICES']['BASE']['DISCOUNT_VALUE'] ?>"
-                    ><?= "Electrolux Professional" . $arItem['PROPERTIES']['Model']['VALUE'] . " " . $productTitle; ?>
+                    ><?= "Electrolux Professional " . $arItem['PROPERTIES']['Model']['VALUE'] . " " . $productTitle; ?>
                     </a>
 
                     <div class="catalog__description">
