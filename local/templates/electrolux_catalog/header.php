@@ -20,8 +20,8 @@ $altUrl = getAltUrl(SITE_CUR_LANG);
 	<meta https-equiv="X-UA-Compatible" content="IE=edge">
 	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico"/>
 	<?php if($altUrl) : ?>
-	<link rel="alternate" href="<?= $curUrl ?>" hreflang="<?= SITE_CUR_LANG ?>">
-	<link rel="alternate" href="<?= $altUrl ?>" hreflang="<?= SITE_ALT_LANG ?>">
+	<link rel="alternate" href="https://<?= $_SERVER['HTTP_HOST'].$altUrl ?>" hreflang="<?= SITE_CUR_LANG ?>">
+	<link rel="alternate" href="https://<?= $_SERVER['HTTP_HOST'].$altUrl ?>" hreflang="<?= SITE_ALT_LANG ?>">
 	<?php endif; ?>
 
 	<meta name="WEB_FORM_MESSAGE_ID" content="<?= WEB_FORM_MESSAGE_ID ?>"/>

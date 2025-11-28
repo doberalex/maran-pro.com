@@ -31,8 +31,8 @@ $altUrl = getAltUrl(SITE_CUR_LANG);
 	<meta itemprop="description" content="<?= GetMessage('PAGES_META_DESCRIPTION') ?>"/>
 	<meta itemprop="image" content="https://www.maran-pro.com/img/screen.png"/>
 	<?php if ($altUrl) : ?>
-		<link rel="alternate" href="<?= $curUrl ?>" hreflang="<?= SITE_CUR_LANG ?>">
-		<link rel="alternate" href="<?= $altUrl ?>" hreflang="<?= SITE_ALT_LANG ?>">
+		<link rel="alternate" href="https://<?= $_SERVER['HTTP_HOST'].$curUrl ?>" hreflang="<?= SITE_CUR_LANG ?>">
+		<link rel="alternate" href="https://<?= $_SERVER['HTTP_HOST'].$altUrl ?>" hreflang="<?= SITE_ALT_LANG ?>">
 	<?php endif; ?>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
