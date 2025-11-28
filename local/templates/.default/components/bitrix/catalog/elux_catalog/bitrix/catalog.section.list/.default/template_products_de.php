@@ -289,7 +289,7 @@ if (0 < $arResult["SECTIONS_COUNT"])
                         <div class="refrigerators__left">
                             <div class="refrigerators__img">
                                 <a href="/en/electrolux/laundry/">
-                                    <img src="/images/laundry.jpg" alt="">
+                                    <img src="/images/laundry.jpg" alt="Wascherei">
                                 </a>
                             </div>
                             <a class="refrigerators__title" href="/de/electrolux/wascherei/">Wascherei</a>

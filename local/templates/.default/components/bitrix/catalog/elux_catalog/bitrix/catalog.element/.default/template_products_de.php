@@ -454,7 +454,7 @@ isset($arResult["IPROPERTY_VALUES"]["ELEMENT_DETAIL_PICTURE_FILE_ALT"]) && $arRe
                     <?php
                     if (!$arResult['DETAIL_PICTURE']) { ?>
                         <a href="#" class="item-img-wrapp " rel="item-imgs">
-                            <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt=""> </a>
+                            <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arResult['NAME'] ?>"> </a>
                         <?php
                     } ?>
                     <?php

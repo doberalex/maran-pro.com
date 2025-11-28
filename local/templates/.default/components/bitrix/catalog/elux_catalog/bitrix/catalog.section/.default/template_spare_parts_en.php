@@ -243,11 +243,11 @@ if (!empty($arResult['ITEMS']))
                            data-price="<?= $arItem['PRICES']['BASE']['DISCOUNT_VALUE'] ?>">
                         <?php
                         if ($arItem['DETAIL_PICTURE']) { ?>
-                            <img width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" src="<?= $file['src'] ?>" alt="">
+                            <img width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" src="<?= $file['src'] ?>" alt="<?= $arItem['NAME'] ?>">
                             <?php
                         }
                         if (!$arItem['DETAIL_PICTURE']) { ?>
-                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arItem['NAME'] ?>">
                             <?php
                         } ?>
                         </a>

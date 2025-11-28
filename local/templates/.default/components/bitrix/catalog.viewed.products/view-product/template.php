@@ -39,7 +39,7 @@ if (SITE_ID === 's1')
                                     <img width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" src="<?= $file['src'] ?>" title="<?= $item['DETAIL_PICTURE']['TITLE'] ?>" alt="<?= $item['DETAIL_PICTURE']['ALT'] ?>">
                                 <?php endif; ?>
                                 <?php if (!$item['DETAIL_PICTURE']): ?>
-                                    <img height="119" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                                    <img height="119" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $item['NAME'] ?>">
                                 <?php endif; ?>
                             </div>
                             <div class="also__text">

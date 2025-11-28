@@ -14,7 +14,7 @@ $this->setFrameMode(true);
 ?>
 <div class="project-detail">
     <div class="item">
-        <img src="<?= $arResult['DETAIL_PICTURE']['SRC'] ?>" alt="">
+        <img src="<?= $arResult['DETAIL_PICTURE']['SRC'] ?>" alt="<?= $arResult["NAME"] ?>">
         <div class="a">
             <h1><?= $arResult["NAME"] ?></h1>
         </div>

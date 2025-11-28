@@ -328,10 +328,10 @@ if (isset($arResult['ITEMS']))
                             <?php
                         } ?>
                         <?php if ($arItem['DETAIL_PICTURE']): ?>
-                            <img src="<?= $file['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="">
+                            <img src="<?= $file['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="<?= $arItem['NAME'] ?>">
                         <?php endif; ?>
                         <?php if (!$arItem['DETAIL_PICTURE']): ?>
-                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arItem['NAME'] ?>">
                         <?php endif; ?>
                     </a>
                     <?php

@@ -5,16 +5,16 @@
 	$count = 1;
 	$count_columns = 1;
 	$menu_class = 1;
-	$menu_img_1 = '<img src="/menu_img/special.jpg" alt="">';
-	$menu_img_2 = '<img src="/menu_img/stock.jpg" alt="">';
-	$menu_img_3 = '<img src="/menu_img/menu-top-submenu-img-1.jpg" alt="">';
-	$menu_img_4 = '<img src="/menu_img/Heißluftdämpfer.png" alt="">';
-	$menu_img_5 = '<img src="/menu_img/Kochblöcke.jpg" alt="">';
-	$menu_img_6 = '<img src="/menu_img/menu-top-submenu-img-2.jpg" alt="">';
-	$menu_img_7 = '<img src="/menu_img/Libero_Line_Tischgeräte.jpg" alt="">';
-	$menu_img_8 = '<img src="/menu_img/menu-top-submenu-img-4.jpg" alt="">';
-	$menu_img_9 = '<img src="/menu_img/menu-top-submenu-img-5.jpg" alt="">';
-	$menu_img_10 = '<img src="/menu_img/menu-top-submenu-img-3.jpg" alt="">';
+	$menu_img_1 = '<img src="/menu_img/special.jpg" alt="special">';
+	$menu_img_2 = '<img src="/menu_img/stock.jpg" alt="stock">';
+	$menu_img_3 = '<img src="/menu_img/menu-top-submenu-img-1.jpg" alt="submenu-img-1">';
+	$menu_img_4 = '<img src="/menu_img/Heißluftdämpfer.png" alt="Heißluftdämpfer">';
+	$menu_img_5 = '<img src="/menu_img/Kochblöcke.jpg" alt="Kochblöcke">';
+	$menu_img_6 = '<img src="/menu_img/menu-top-submenu-img-2.jpg" alt="submenu-img-2">';
+	$menu_img_7 = '<img src="/menu_img/Libero_Line_Tischgeräte.jpg" alt="Libero Line Tischgeräte">';
+	$menu_img_8 = '<img src="/menu_img/menu-top-submenu-img-4.jpg" alt="submenu-img-4">';
+	$menu_img_9 = '<img src="/menu_img/menu-top-submenu-img-5.jpg" alt="submenu-img-5">';
+	$menu_img_10 = '<img src="/menu_img/menu-top-submenu-img-3.jpg" alt="submenu-img-3">';
 	$no_menu = 1;
 ?>
 <ul class="menu-top">

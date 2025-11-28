@@ -232,10 +232,10 @@ isset($arResult["IPROPERTY_VALUES"]["ELEMENT_DETAIL_PICTURE_FILE_ALT"]) && $arRe
                     <img style="display:none" id="<?= $arItemIDs['PICT'] ?>">
                     <?php if ($arResult['DETAIL_PICTURE']): ?>
                         <a class="item-fancy" href="<?= $arResult['DETAIL_PICTURE']['SRC'] ?>" rel="item-imgs">
-                            <img itemprop="image"  src="<?= $arResult['smallyIMG']['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="">
+                            <img itemprop="image"  src="<?= $arResult['smallyIMG']['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="<?= $arResult['NAME'] ?>">
                         </a>
                     <? else: ?>
-                        <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                        <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arResult['NAME'] ?>">
                     <?php endif; ?>
 
                     <div style="clear: both;"></div>

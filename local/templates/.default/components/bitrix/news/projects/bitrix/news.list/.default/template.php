@@ -28,11 +28,11 @@ $this->setFrameMode(true);
                             <?
                             $file = CFile::ResizeImageGet($arItem['DETAIL_PICTURE'], array('width' => 540, 'height' => 300), BX_RESIZE_IMAGE_PROPORTIONAL, true);
                             ?>
-                            <img src="<?= $file['src'] ?>" alt="">
+                            <img src="<?= $file['src'] ?>" alt="<?= $arItem["NAME"] ?>">
                             <a href="<?= $arItem["DETAIL_PAGE_URL"] ?>">
                                 <h2>
-                                <?= $arItem["NAME"] ?>
-                                    </h2>
+                                    <?= $arItem["NAME"] ?>
+                                </h2>
                             </a>
                         </div>
                     </div>

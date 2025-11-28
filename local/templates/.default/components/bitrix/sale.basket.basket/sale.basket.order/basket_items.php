@@ -36,7 +36,7 @@ if ($APPLICATION->GetCurDir() != $registerUrl) { ?>
                                      data-quantity="<?= $items['QUANTITY'] ?>"
                                      data-category="<?= $arIBlockSection['NAME'] ?>"></div>
                                 <div class="img">
-                                    <img src="<?= $picture ?>" alt="">
+                                    <img src="<?= $picture ?>" alt="<?= $items['NAME'] ?>">
                                 </div>
                                 <a class="order-info__name" href="<?= $items["DETAIL_PAGE_URL"] ?>">
                                         <?php $name = $items['NEW_NAME'];
