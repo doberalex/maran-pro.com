@@ -98,7 +98,7 @@ $strAlt = (
                             <?php endif; ?>
                             <?php if(!$arResult['DETAIL_PICTURE']): ?>
                                 <a  href="#" class="item-img-wrapp " rel="item-imgs">
-                                <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt=""> </a>
+                                <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arResult['NAME'] ?>"> </a>
                             <?php endif; ?>
 
                             <?php

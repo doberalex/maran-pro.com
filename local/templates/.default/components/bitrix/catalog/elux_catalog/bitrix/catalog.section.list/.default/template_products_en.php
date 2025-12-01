@@ -314,7 +314,7 @@ if ($arResult["SECTION"]["DEPTH_LEVEL"] == 0) { ?>
                     <div class="refrigerators__left">
                         <div class="refrigerators__img">
                             <a href="/en/electrolux/laundry/">
-                                <img src="/images/laundry.jpg" alt="">
+                                <img src="/images/laundry.jpg" alt="Laundry">
                             </a>
                         </div>
                         <a class="refrigerators__title" href="/en/electrolux/laundry/">Laundry</a>

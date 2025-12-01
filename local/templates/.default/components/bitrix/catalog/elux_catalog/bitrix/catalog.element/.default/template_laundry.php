@@ -413,18 +413,14 @@ $strAlt = (
                     <img style="display:none" id="<?= $arItemIDs['PICT']; ?>">
                     <?php if ($arResult['DETAIL_PICTURE']): ?>
                         <a href="<?= $arResult['DETAIL_PICTURE']['SRC'] ?>" class="item-img-wrapp item-fancy" rel="item-imgs">
-                            <img itemprop="image" src="<?= $arResult['smallyIMG']['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="">
+                            <img itemprop="image" src="<?= $arResult['smallyIMG']['src'] ?>" width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" alt="<?= $arResult['NAME'] ?>">
                         </a>
                     <?php else: ?>
                         <span class="item-img-wrapp">
-                        <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                        <img itemprop="image" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arResult['NAME'] ?>">
                     </span>
                     <?php endif; ?>
-                    <a class="product__award" href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html"
-                       target="_blank"
-                       onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-                        <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png">
-                    </a>
+                    
                 </div>
                 <?php
             }

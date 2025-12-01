@@ -92,7 +92,7 @@ $count = 0;
                                                                 $file = CFile::ResizeImageGet($id_pic, array('width' => 150, 'height' => 150), BX_RESIZE_IMAGE_PROPORTIONAL, true);
                                                                 echo '<img src="' . $file['src'] . '" width="' . $file['width'] . '"  />';
                                                             } else
-                                                                echo '<img src="/img/sorry_big_'.SITE_CUR_LANG.'.gif" alt="">';
+                                                                echo '<img src="/img/sorry_big_'.SITE_CUR_LANG.'.gif" alt="'.$items['NAME'].'">';
                                                             ?>
                                                         </a>
                                                         <div class="order__list-info">

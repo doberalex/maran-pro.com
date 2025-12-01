@@ -36,7 +36,7 @@ if ($APPLICATION->GetCurDir() != $registerUrl) { ?>
                                      data-quantity="<?= $items['QUANTITY'] ?>"
                                      data-category="<?= $arIBlockSection['NAME'] ?>"></div>
                                 <div class="img">
-                                    <img src="<?= $picture ?>" alt="">
+                                    <img src="<?= $picture ?>" alt="<?= $items['NAME'] ?>">
                                 </div>
                                 <a class="order-info__name" href="<?= $items["DETAIL_PAGE_URL"] ?>">
                                         <?php $name = $items['NEW_NAME'];
@@ -85,9 +85,4 @@ if ($APPLICATION->GetCurDir() != $registerUrl) { ?>
         </div>
     </div>
 <? } ?>
-<div align="center"><br>
-    <a href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html" target="_blank"
-       onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-        <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png">
-    </a>
-</div>
+

@@ -103,7 +103,7 @@ $count = 0;
                                         ?>
                                         <div class="order-item__position">
                                             <a href="<?= $items["DETAIL_PAGE_URL"] ?>" class="order-item__position-photo">
-                                                <img src="<?=$src?>" alt="">
+                                                <img src="<?=$src?>" alt="<?= $items["NEW_NAME"] ?>">
                                             </a>
                                             <div class="order-item__position-body">
                                                 <a class="order-item__position-name" href="<?= $items["DETAIL_PAGE_URL"] ?>"><?= $items["NEW_NAME"] ?></a>
@@ -278,7 +278,7 @@ $count = 0;
                                                         $file = CFile::ResizeImageGet($id_pic, array('width' => 150, 'height' => 150), BX_RESIZE_IMAGE_PROPORTIONAL, true);
                                                         echo '<img src="' . $file['src'] . '" width="' . $file['width'] . '"  />';
                                                     } else
-                                                        echo '<img src="/img/sorry_big_'.SITE_CUR_LANG.'.gif" alt="">';
+                                                        echo '<img src="/img/sorry_big_'.SITE_CUR_LANG.'.gif" alt="'.$items["NEW_NAME"].'">';
                                                     ?>
                                                 </a>
                                                 <div class="card-tovar__body">

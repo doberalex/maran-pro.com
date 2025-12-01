@@ -73,11 +73,7 @@ if (strlen($arResult["ERROR_MESSAGE"]) <= 0) {
     </form>
     <?
 } else { ?>
-    <div align="center"><br>
-        <a href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html" target="_blank"
-           onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-            <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png" height="80">
-        </a>
+    <div align="center">
     </div>
 
     <?php

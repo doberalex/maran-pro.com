@@ -38,7 +38,7 @@ if (CModule::IncludeModule("iblock")) {
                                                      alt="<?= $item['DETAIL_PICTURE']['ALT'] ?>">
                                             <?php endif; ?>
                                             <?php if (!$ar_result['PICTURE']): ?>
-                                                <img height="119" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                                                <img height="119" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $ar_result['NAME']; ?>">
                                             <?php endif; ?>
                                         </div>
                                         <div class="also__text"><?= $ar_result['NAME']; ?></div>

@@ -99,7 +99,7 @@ if ($normalCount > 0) { ?>
                                                 $url = "/img/sorry_big_".SITE_CUR_LANG.".gif";
                                             endif;
                                             ?>
-                                            <a class="cart__img" href="<?= $arItem["DETAIL_PAGE_URL"] ?>"><img src="<?= $url ?>" alt=""></a>
+                                            <a class="cart__img" href="<?= $arItem["DETAIL_PAGE_URL"] ?>"><img src="<?= $url ?>" alt="<?= $arItem["NAME"] ?>"></a>
 
                                             <?
                                             if (!empty($arItem["BRAND"])):
@@ -545,12 +545,7 @@ if ($normalCount > 0) { ?>
                             </td>
 
                             <td>
-                                <a href="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/details_de.html"
-                                   target="_blank"
-                                   onclick="window.open(this.href, '', 'width = 600, height = 615, left = 100, top = 200'); return false;">
-                                    <img src="https://pci.usd.de/compliance/5552-3322-31A5-65BC-F21C-F4F6/seal_ctv_100.png"
-                                         class="sign-icon">
-                                </a>
+                            
                             </td>
                         </tr>
                     </table>
@@ -574,11 +569,11 @@ if ($normalCount > 0) { ?>
                 </div>
             </div>
             <div class="cart__payment">
-                <img src="/images/ico/visa.png" alt="">
-                <img src="/images/ico/mastercard.png" alt="">
-                <img src="/images/ico/maestro.png" alt="">
-                <img src="/images/ico/paypal.png" alt="">
-                <img src="/images/ico/sofort.png" alt="">
+                <img src="/images/ico/visa.png" alt="visa">
+                <img src="/images/ico/mastercard.png" alt="mastercard">
+                <img src="/images/ico/maestro.png" alt="maestro">
+                <img src="/images/ico/paypal.png" alt="paypal">
+                <img src="/images/ico/sofort.png" alt="sofort">
             </div>
         </div>
     </section>

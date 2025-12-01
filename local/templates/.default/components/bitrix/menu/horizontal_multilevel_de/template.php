@@ -5,15 +5,15 @@ $bool2 = false;
 $count = 1;
 $count_columns = 1;
 $menu_class = 1;
-$menu_img_1 = '<img src="/images/menu/menu-top-submenu-spares.jpg" alt="">';
-$menu_img_2 = '<img src="/images/menu/menu-top-submenu-industrial.jpg" alt="">';
-$menu_img_3 = '<img src="/images/menu/menu-top-submenu-cook-chill.jpg" alt="">';
-$menu_img_4 = '<img src="/images/menu/menu-top-submenu-modular.jpg" alt="">';
-$menu_img_5 = '<img src="/images/menu/menu-top-submenu-refrigeration.jpg" alt="">';
-$menu_img_6 = '<img src="/images/menu/menu-top-submenu-libero.jpg" alt="">';
-$menu_img_7 = '<img src="/images/menu/menu-top-submenu-servery.jpg" alt="">';
-$menu_img_8 = '<img src="/images/menu/menu-top-submenu-food-preparation.jpg" alt="">';
-$menu_img_9 = '<img src="/images/menu/menu-top-submenu-dishwashing.jpg" alt="">';
+$menu_img_1 = '<img src="/images/menu/menu-top-submenu-spares.jpg" alt="spares">';
+$menu_img_2 = '<img src="/images/menu/menu-top-submenu-industrial.jpg" alt="industrial">';
+$menu_img_3 = '<img src="/images/menu/menu-top-submenu-cook-chill.jpg" alt="cook-chill">';
+$menu_img_4 = '<img src="/images/menu/menu-top-submenu-modular.jpg" alt="modular">';
+$menu_img_5 = '<img src="/images/menu/menu-top-submenu-refrigeration.jpg" alt="refrigeration">';
+$menu_img_6 = '<img src="/images/menu/menu-top-submenu-libero.jpg" alt="libero">';
+$menu_img_7 = '<img src="/images/menu/menu-top-submenu-servery.jpg" alt="servery">';
+$menu_img_8 = '<img src="/images/menu/menu-top-submenu-food-preparation.jpg" alt="food-preparation">';
+$menu_img_9 = '<img src="/images/menu/menu-top-submenu-dishwashing.jpg" alt="dishwashing">';
 $no_menu = 1;
 ?>
     <div class="header__nav-inner">
@@ -176,7 +176,7 @@ if ($arItem['DEPTH_LEVEL'] == 2 and $no_menu != 10) {?>
         </ul>
         <div class="col-md-3"></div>
         <div class="header__nav-img" style="width: 640px">
-            <img src="/images/menu/menu-top-submenu-laundry.jpg" alt="">
+            <img src="/images/menu/menu-top-submenu-laundry.jpg" alt="laundry">
         </div>
     </div>
 </div>

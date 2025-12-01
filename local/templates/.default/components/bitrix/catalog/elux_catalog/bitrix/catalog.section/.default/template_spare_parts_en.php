@@ -147,7 +147,16 @@ if (!empty($arResult['ITEMS']))
 	?>
 <section class="spares-catalog section">
     <div class="wrap">
-        <h1 class="h1 --small"><?= "$catalogTitle $catalogPage: " . implode(', ', $titleList) ?></h1>
+        <h1 class="h1 --small">
+            <?php
+            // Если это инфоблок запчастей — не выводим titleList
+            if ($arParams['IBLOCK_ID'] == IBLOCK_ID_CATALOG_SPARE_PARTS) {
+                echo "$catalogTitle $catalogPage";
+            } else {
+                echo "$catalogTitle $catalogPage: " . implode(', ', $titleList);
+            }
+            ?>
+        </h1>
 <!--        <h4>Search by PNC:</h4>-->
         <?php
         $APPLICATION->IncludeComponent(
@@ -234,11 +243,11 @@ if (!empty($arResult['ITEMS']))
                            data-price="<?= $arItem['PRICES']['BASE']['DISCOUNT_VALUE'] ?>">
                         <?php
                         if ($arItem['DETAIL_PICTURE']) { ?>
-                            <img width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" src="<?= $file['src'] ?>" alt="">
+                            <img width="<?= $file['width'] ?>" height="<?= $file['height'] ?>" src="<?= $file['src'] ?>" alt="<?= $arItem['NAME'] ?>">
                             <?php
                         }
                         if (!$arItem['DETAIL_PICTURE']) { ?>
-                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="">
+                            <img height="118" src="/img/sorry_big_<?= SITE_CUR_LANG ?>.gif" alt="<?= $arItem['NAME'] ?>">
                             <?php
                         } ?>
                         </a>
@@ -886,7 +895,14 @@ if (!empty($arResult['ITEMS']))
     <section class="section --editor">
         <div class="wrap">
             <p>
-		        <?= "$catalogTitle $catalogPage: " . implode(', ', $titleList) ?>
+                <?php
+                // Если это инфоблок запчастей — не выводим titleList
+                if ($arParams['IBLOCK_ID'] == IBLOCK_ID_CATALOG_SPARE_PARTS) {
+                    echo "$catalogTitle $catalogPage";
+                } else {
+                    echo "$catalogTitle $catalogPage: " . implode(', ', $titleList);
+                }
+                ?>
             </p>
         </div>
     </section>

@@ -1,0 +1,415 @@
+@media (min-width: 992px) and (max-width: 1201px) {
+    .head-menu > li + li {
+        padding-left: 11px;
+    }
+    .head-menu > li {
+        margin-left: 0;
+    }
+}
+
+.row-flex {
+    display: flex;
+}
+.row-flex .col-flex-10  {
+    width: 10%;
+    flex: 0 0 10%;
+}
+.row-flex .col-flex-20  {
+    width: 20%;
+    flex: 0 0 20%;
+}
+.row-flex .col-flex-30  {
+    width: 30%;
+    flex: 0 0 30%;
+}
+.row-flex .col-flex-40  {
+    width: 40%;
+    flex: 0 0 40%;
+}
+.row-flex .col-flex-50  {
+    width: 50%;
+    flex: 0 0 50%;
+}
+.row-flex .col-flex-60  {
+    width: 60%;
+    flex: 0 0 60%;
+}
+.row-flex .col-flex-70  {
+    width: 70%;
+    flex: 0 0 70%;
+}
+.row-flex .col-flex-80  {
+    width: 80%;
+    flex: 0 0 80%;
+}
+.row-flex .col-flex-90  {
+    width: 90%;
+    flex: 0 0 90%;
+}
+.row-flex .col-flex-100 {
+    width: 100%;
+    flex: 0 0 100%;
+}
+
+
+.other-projects__container {
+    margin-top: 70px;
+}
+.other-projects__container h2 {
+    margin-bottom: 15px;
+}
+
+/* Фикс поля поиска */
+.header-nav-search .input {
+    border: 1px solid transparent;
+}
+
+/* Скрытый элемент */
+.hidden {
+    display: none !important;
+}
+
+/* Скрытие стелочек у аккордеонов */
+.panel__title:before,
+.panel__title.panel__title--no-arrow:before {
+    content: none !important;
+}
+
+/* Отуступ у кастомных селектов */
+.item_form .select2,
+.bx-auth-reg .select2 {
+    margin-bottom: 10px;
+}
+
+/* Вкладки в профиле */
+.tabs-nav-cabinet {
+    display: flex;
+    flex-wrap: nowrap;
+}
+.tabs-nav-cabinet li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.cabinet-table__mobile {
+    display: none;
+}
+
+.project-detail .item img {
+    width: 100% !important;
+    height: 100% !important;
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: auto !important;
+    object-fit: cover !important;
+}
+
+.project-detail .item .a h1,
+.project-list .item a h2 {
+    padding-left: 80px !important;
+    padding-right: 80px !important;
+}
+
+/* Адаптив (Laptop) */
+@media (max-width: 1024px) {
+    /* Хлебные крошки */
+    .breadcrumb {
+        padding: 8px 0;
+    }
+    .breadcrumb li {
+        display: inline;
+        float: none;
+        line-height: 2;
+    }
+}
+/* Адаптив (мобильная версия) */
+@media (max-width: 767px) {
+    .items_row_form__radio label {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+    }
+
+    .order-form-col .panel__body {
+        padding: 20px 0 16px 30px;
+    }
+
+    .item_form {
+        padding-right: 10px;
+        margin-right: 0;
+    }
+
+    .project-list .item a h2,
+    .project-detail .item .a h1 {
+        padding: 28px !important;
+        width: 100%;
+    }
+
+    /* Фикс размеров ReCaptcha */
+    .modal .g-recaptcha > div {
+        transform: scale(0.8);
+    }
+    .modal .g-recaptcha {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* Поле для ввода купона в корзине */
+    .bx_ordercart_coupon > span {
+        display: block;
+        margin-bottom: 10px;
+    }
+    .bx_ordercart_coupon input {
+        margin-left: 0 !important;
+    }
+
+    .footer .pci img {
+        width: 75px;
+    }
+
+    .intro-desc {
+        width: 100% !important;
+    }
+
+    /* Каталог запчастей */
+    .catalog-list-table__spare-parts tr {
+        display: flex !important;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .catalog-list-table__spare-parts tr:after {
+        content: none !important;
+    }
+    .catalog-list-table__spare-parts .clt-desc {
+        margin-left: 0;
+    }
+    .catalog-list-table__spare-parts .clt-price {
+        margin-left: 15px !important;
+    }
+
+    /* Форма обратной связи */
+    .form-contacts-inputs label {
+        display: block;
+        font-size: 16px;
+        font-weight: bold;
+        margin-bottom: 2px;
+    }
+    .form-contacts-inputs .form-block-input {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 1199px) {
+    /*.items_row_form {*/
+    /*    margin-bottom: 0 !important;*/
+    /*}*/
+    .items_row_form__radio {
+        margin-top: 20px !important;
+    }
+    .item_form select {
+        padding: 3px 6px 4px;
+    }
+}
+
+.checkbox_row {
+    display: inline-block;
+}
+.checkbox_line {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    font-size: 14px;
+    box-sizing: border-box;
+    float: left;
+}
+.checkbox_line input {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    margin-right: 6px;
+}
+
+.delivery__collapse--collapsed {
+    display: none;
+}
+.cart-table__wrapper {
+    display: block;
+    width: 100%;
+}
+
+.cab-state {
+    text-align: center;
+}
+
+.order-card-info {
+    /*background-color: #f2f5f7;*/
+    padding-top: 10px;
+    border-top: solid 1px #cdcfd1;
+}
+
+/* Список заказов в адаптиве */
+.cabinet-table__desktop {
+    display: none;
+}
+.cabinet-table__mobile {
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .cabinet-table__desktop {
+        display: block;
+    }
+    .cabinet-table__mobile {
+        display: none;
+    }
+}
+
+.order-list__container {
+    display: block;
+    padding-top: 7px;
+}
+.order-item {
+    display: block;
+    margin-bottom: 15px;
+    background-color: #fff;
+    color: #111541;
+}
+.order-item__header {
+    display: flex;
+    background-color: #111541;
+    padding: 9px 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+.order-item__number {
+    font-size: 14px;
+    color: #FFF;
+}
+.order-item__buttons {}
+.order-item__collapse-details {
+    background: url("../../electrolux_inner_en/img/ct-more-icons.png");
+    width: 15px;
+    height: 9px;
+    margin-right: 3px;
+    transform: rotate(180deg);
+    transition: transform 0.3s ease;
+}
+.order-item__collapse-details--collapsed {
+    transform: rotate(0deg);
+}
+.order-item__body {
+    padding: 15px 10px;
+}
+.order-item__short-details {
+    padding-top: 3px;
+    margin-bottom: 10px;
+}
+.order-item__short-details-table {
+    width: 100%;
+    font-size: 14px;
+}
+.order-item__short-details-table tr td {
+    padding-bottom: 5px;
+}
+.order-item__short-details-table tr td:first-child {
+    width: 130px;
+    font-weight: bold;
+}
+.order-item__details {
+    padding-top: 4px;
+}
+.order-item__details--collapsed {
+    display: none;
+}
+.order-item__details__group {}
+.order-item__details__group-title {
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+.order-item__details-table {
+    width: 100%;
+}
+.order-item__details-table tr td {
+    padding-bottom: 10px;
+    font-size: 13px;
+}
+.order-item__details-table tr td:first-child {
+    width: 130px;
+}
+.order-item__details__positions {
+    background-color: #f2f5f7;
+    padding: 15px;
+    margin-left: -10px;
+    margin-right: -10px;
+    margin-top: 11px;
+    margin-bottom: 17px;
+}
+.order-item__position {
+    display: flex;
+    flex-wrap: nowrap;
+    margin-bottom: 10px;
+    align-items: center;
+}
+.order-item__position:last-child {
+    margin-bottom: 0;
+}
+.order-item__position-photo {
+    flex: 0 0 55px;
+    width: 55px;
+    min-height: 55px;
+    padding: 5px;
+    background-color: #FFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.order-item__position-body {
+    padding-left: 8px;
+    flex-grow: 1;
+    overflow: hidden;
+}
+.order-item__position-name {
+    color: #8d8e8e;
+    font-size: 11px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 100%;
+    display: block;
+    max-width: 100%;
+    margin-bottom: 3px;
+}
+.order-item__position-count {
+    font-size: 11px;
+    margin-bottom: 3px;
+    color: #b1b2b2;
+}
+.order-item__position-price {
+    font-size: 15px;
+}
+.order-item__buttons {
+    padding-top: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+.order-item__button-group .btn {
+    font-size: 12px;
+}
+
+.form-small-caption {
+    margin-bottom: 20px;
+    font-size: 12px;
+}
+
+@media (max-width: 767px) {
+    .product__footer .counter {
+        display: none;
+    }
+}
